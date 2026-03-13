@@ -1,0 +1,32 @@
+{
+  "acceptanceCriteria": [
+    {
+      "id": 1,
+      "criteria": "User should be able to create an employee using POST /pim/employees"
+    },
+    {
+      "id": 2,
+      "criteria": "Request payload must contain firstName, lastName, middleName"
+    },
+    {
+      "id": 3,
+      "criteria": "API should return HTTP status 200 for successful creation"
+    },
+    {
+      "id": 4,
+      "criteria": "System should generate unique empNumber"
+    },
+    {
+      "id": 5,
+      "criteria": "Response should contain employee details under data object"
+    }
+  ],
+  "apiRequestDetails": {
+    "feature": "Create Employee API",
+    "application": "OrangeHRM",
+    "endpoint": {
+      "method": "POST",
+      "url": "{{base_url}}/web/index.php/api/v2/pim/employees"
+    }
+  }
+}
